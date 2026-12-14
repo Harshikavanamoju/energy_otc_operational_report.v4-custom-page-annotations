@@ -1,0 +1,53 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:table="sap.ui.table" xmlns:rowmodes="sap.ui.table.rowmodes" xmlns:core="sap.ui.core" xmlns:ff="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns:f="sap.f" xmlns:plugins="sap.m.plugins" xmlns:columnmenu="sap.m.table.columnmenu" xmlns:sap.ui.fl="sap.ui.fl" xmlns:sap.ui.dt="sap.ui.dt" xmlns:fb="sap.ui.comp.filterbar" xmlns:svm="sap.ui.comp.smartvariants" xmlns:app="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" controllerName="zns.zfotc.energyotcoperationalreport.ext.controller.Report" displayBlock="true">
+<f:DynamicPage id="_IDGenDynamicPage1" headerExpanded="true">
+<f:title>
+<f:DynamicPageTitle id="_IDGenDynamicPageTitle">
+<f:heading>
+<svm:SmartVariantManagement id="svm" showExecuteOnSelection="true" persistencyKey="MyReportFilter" save="true"/>
+</f:heading>
+</f:DynamicPageTitle>
+</f:title>
+<f:header>
+<f:DynamicPageHeader id="_IDGenDynamicPageHeader">
+<fb:FilterBar id="filterbar" persistencyKey="myPersKey" useToolbar="false" showClearOnFB="true" search="onGoToReport" clear="onFilterChange">
+<!-- Filter fields are generated from UI.SelectionFields in annotations/annotation.xml -->
+</fb:FilterBar>
+</f:DynamicPageHeader>
+</f:header>
+<f:content>
+<Page id="page" showHeader="false" class="fullPage">
+<HBox id="buttons" justifyContent="End" alignItems="Center">
+<HBox id="totalBox" justifyContent="End" class="sapUiSmallMargin sapUiTinyMarginTop">
+<Text id="sumQty" text="" class="sapUiSmallMarginEnd sapUiTinyMarginTop"/>
+<Text id="sumNet" text="" class="sapUiSmallMarginEnd sapUiTinyMarginTop"/>
+</HBox>
+<Button id="_IDGenButton" icon="sap-icon://action-settings" press="onOpenColumnsDialog" tooltip="Settings"/>
+<Button id="_IDGenButton1" press="onExportToExcel" icon="sap-icon://excel-attachment"/>
+<Button id="_IDGenButton2" text="Subtotal" press="onOpenColumnSelector"/>
+<Button id="_IDGenButton3" text="Update Plants" press="onUpdatePlant"/>
+</HBox>
+<!--  <ScrollContainer horizontal="true" vertical="true" width="100%">  -->
+<VBox id="tableContainer" class="tableContainer" renderType="Bare">
+<!--  <VBox fitContainer="true" height="100%">  -->
+<table:Table id="otcTable" sort="onSort" columnResize="onColumnResize" columnMove="onColumnMove" ariaLabelledBy="title" rows="{path: 'combinedModel>/'}" selectionMode="MultiToggle" enableColumnReordering="true" visibleRowCountMode="Auto" minAutoRowCount="10" rowHeight="25">
+<table:dependents>
+<plugins:CellSelector id="cellSelector"/>
+<plugins:CopyProvider id="copyProvider" extractData=".extractData"/>
+<columnmenu:Menu id="menu">
+<columnmenu:items>
+<columnmenu:ActionItem id="_IDGenActionItem" icon="sap-icon://sort" label="Sort" press="onColumnHeaderItemPress"/>
+<columnmenu:ActionItem id="_IDGenActionItem1" icon="sap-icon://table-column" label="Columns" press="onColumnHeaderItemPress"/>
+</columnmenu:items>
+</columnmenu:Menu>
+</table:dependents>
+<table:noData>
+<Text id="noDataText" class="centerNoDataText" text="No Sales order record exists for given filters"/>
+</table:noData>
+<!-- Columns are generated from UI.LineItem in annotations/annotation.xml -->
+</table:Table>
+</VBox>
+<!--  </ScrollContainer>  -->
+</Page>
+</f:content>
+</f:DynamicPage>
+</mvc:View>

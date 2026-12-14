@@ -1,0 +1,703 @@
+<edmx:Edmx xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Version="4.0">
+    <edmx:Reference Uri="https://sap.github.io/odata-vocabularies/vocabularies/UI.xml">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://sap.github.io/odata-vocabularies/vocabularies/Common.xml">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="https://sap.github.io/odata-vocabularies/vocabularies/HTML5.xml">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata4/sap/zui_otcoperationalreport_o4/srvd/sap/zui_otcoperationalreport/0001/$metadata">
+        <edmx:Include Namespace="com.sap.gateway.srvd.zui_otcoperationalreport.v0001" Alias="SAP__self"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="local">
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType">
+                <Annotation Term="UI.FieldGroup" Qualifier="GeneratedGroup">
+                    <Record Type="UI.FieldGroupType">
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SalesOrder"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SalesOrderItem"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SalesOrganization"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SalesOrderType"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="DistributionChannel"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="Plant"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="CreationDate"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="Material"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SalesOrderItemCategory"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="DeliveryDate"/>
+                                    <PropertyValue Property="Value" Path="DeliveryDate"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="OrderQuantity"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="OrderQuantityUnit"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="DeliveryGroup"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="UnderlyingPurchaseOrderItem"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="Customer"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="CustomerName"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="CustomerPO"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="ShippingPoint"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="MaterialGroup"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="ProductHierarchy"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="LineItemRejection"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="DeliveryBlockReason"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="LineLevelDeliveryBlock"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="SDProcessStatus"/>
+                                    <PropertyValue Property="Value" Path="SDProcessStatus"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="LineItemNetPrice"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="LineItemNetValue"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="NetOrderValue"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="currency"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="BOMHeaderPrice"/>
+                                    <PropertyValue Property="Value" Path="BOMHeaderPrice"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="BOMComponentTotal"/>
+                                    <PropertyValue Property="Value" Path="BOMComponentTotal"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="FiscalYearVariant"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="ShippingType"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="IncotermsPart1"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="SortZTAP"/>
+                                    <PropertyValue Property="Value" Path="SortZTAP"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SalesGroup"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="DelivBlockReasonForSchedLine"/>
+                                    <PropertyValue Property="Value" Path="DelivBlockReasonForSchedLine"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="LineItemRejectionCode"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="GoodsReceiptDate"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="PurchaseOrder"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="DeliveryStatusDescription"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="GoodsReceiptQuantity"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="TotalCreditCheckStatus"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="TotalDeliveryStatus"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="OrderRelatedBillingStatus"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="StatusCriticality"/>
+                                    <PropertyValue Property="Value" Path="StatusCriticality"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="StatusCriticalityDescription"/>
+                                    <PropertyValue Property="Value" Path="StatusCriticalityDescription"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="ShipNotBilledStatus"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="ShipNotBilledCriticality"/>
+                                    <PropertyValue Property="Value" Path="ShipNotBilledCriticality"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SoldTo"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="Region"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="prd_hir"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="CustomerExpectedPrice"/>
+                                    <PropertyValue Property="Value" Path="CustomerExpectedPrice"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="DeliveryQty"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="UnconfirmedQty"/>
+                                    <PropertyValue Property="Value" Path="UnconfirmedQty"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="po_type"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="service_render_date"/>
+                                    <PropertyValue Property="Value" Path="service_render_date"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="ShippedQty"/>
+                                    <PropertyValue Property="Value" Path="ShippedQty"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="open_status"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="open_status_desc"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SoldToPartyDescription"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="Order_reason"/>
+                                    <PropertyValue Property="Value" Path="Order_reason"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="created_by"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="Baseunit"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="Confirmed_qunatity"/>
+                                    <PropertyValue Property="Value" Path="Confirmed_qunatity"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="Material_Availability_Date"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="BillingBlock"/>
+                                    <PropertyValue Property="Value" Path="BillingBlock"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="SalesOffice"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="DocumentDate"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="StorageLocation"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="EtaCustomerDate"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="EtdDate"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="GoodsIssueDate"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="BilledDate"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.Facets">
+                    <Collection>
+                        <Record Type="UI.ReferenceFacet">
+                            <PropertyValue Property="ID" String="GeneratedFacet1"/>
+                            <PropertyValue Property="Label" String="General Information"/>
+                            <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup#GeneratedGroup"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="UI.SelectionFields">
+                    <Collection>
+                        <PropertyPath>CreationDate</PropertyPath>
+                        <PropertyPath>SalesOrder</PropertyPath>
+                        <PropertyPath>SalesOrganization</PropertyPath>
+                        <PropertyPath>created_by</PropertyPath>
+                        <PropertyPath>open_status_desc</PropertyPath>
+                        <PropertyPath>Order_reason</PropertyPath>
+                        <PropertyPath>SalesOrderType</PropertyPath>
+                        <PropertyPath>DistributionChannel</PropertyPath>
+                        <PropertyPath>SoldTo</PropertyPath>
+                        <PropertyPath>Material</PropertyPath>
+                        <PropertyPath>MaterialGroup</PropertyPath>
+                        <PropertyPath>Plant</PropertyPath>
+                        <PropertyPath>CustomerPO</PropertyPath>
+                        <PropertyPath>LineItemRejectionCode</PropertyPath>
+                        <PropertyPath>DelivBlockReasonForSchedLine</PropertyPath>
+                        <PropertyPath>Customer</PropertyPath>
+                        <PropertyPath>SalesOffice</PropertyPath>
+                        <PropertyPath>DocumentDate</PropertyPath>
+                        <PropertyPath>ProductHierarchy</PropertyPath>
+                        <PropertyPath>StorageLocation</PropertyPath>
+                        <PropertyPath>SalesOrderItemCategory</PropertyPath>
+                        <PropertyPath>EtaCustomerDate</PropertyPath>
+                        <PropertyPath>EtdDate</PropertyPath>
+                        <PropertyPath>Material_Availability_Date</PropertyPath>
+                        <PropertyPath>GoodsIssueDate</PropertyPath>
+                        <PropertyPath>BilledDate</PropertyPath>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="UI.LineItem">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SalesOrder"/>
+                            <PropertyValue Property="Label" String="Sales Order"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SalesOrderItem"/>
+                            <PropertyValue Property="Label" String="Sales Order Item"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SalesOrganization"/>
+                            <PropertyValue Property="Label" String="Sales Organization"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="created_by"/>
+                            <PropertyValue Property="Label" String="Created By"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="OrderQuantity"/>
+                            <PropertyValue Property="Label" String="Order Quantity"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="LineItemNetValue"/>
+                            <PropertyValue Property="Label" String="Line Item Net Value"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SoldTo"/>
+                            <PropertyValue Property="Label" String="Sold To Party"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Region"/>
+                            <PropertyValue Property="Label" String="Region"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Material"/>
+                            <PropertyValue Property="Label" String="Material"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="MaterialGroup"/>
+                            <PropertyValue Property="Label" String="Material Group"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Confirmed_qunatity"/>
+                            <PropertyValue Property="Label" String="Confirmed Quantity"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Material_Availability_Date"/>
+                            <PropertyValue Property="Label" String="Material Availability Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="service_render_date"/>
+                            <PropertyValue Property="Label" String="Service Render Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Plant"/>
+                            <PropertyValue Property="Label" String="Plant"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="open_status_desc"/>
+                            <PropertyValue Property="Label" String="Order Status"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Order_reason"/>
+                            <PropertyValue Property="Label" String="Order Reason"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SalesOrderType"/>
+                            <PropertyValue Property="Label" String="Sales Order Type"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DistributionChannel"/>
+                            <PropertyValue Property="Label" String="Distribution Channel"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="LineItemNetPrice"/>
+                            <PropertyValue Property="Label" String="Line Item Net Price"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="CreationDate"/>
+                            <PropertyValue Property="Label" String="Creation Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryDate"/>
+                            <PropertyValue Property="Label" String="Delivery Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SalesOrderItemCategory"/>
+                            <PropertyValue Property="Label" String="Sales Order Item Category"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="OrderQuantityUnit"/>
+                            <PropertyValue Property="Label" String="Order Quantity Unit"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryGroup"/>
+                            <PropertyValue Property="Label" String="Delivery Group"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="UnderlyingPurchaseOrderItem"/>
+                            <PropertyValue Property="Label" String="Underlying Purchase Order Item"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Customer"/>
+                            <PropertyValue Property="Label" String="Customer"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="CustomerName"/>
+                            <PropertyValue Property="Label" String="Customer Name"/>
+                            <Annotation Term="HTML5.CssDefaults">
+                                <Record Type="HTML5.CssDefaultsType">
+                                    <PropertyValue Property="width" String="20rem"/>
+                                </Record>
+                            </Annotation>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="CustomerPO"/>
+                            <PropertyValue Property="Label" String="Customer PO"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ShippingPoint"/>
+                            <PropertyValue Property="Label" String="Shipping Point"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ProductHierarchy"/>
+                            <PropertyValue Property="Label" String="Product Hierarchy"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="LineItemRejection"/>
+                            <PropertyValue Property="Label" String="Line Item Rejection"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryBlockReason"/>
+                            <PropertyValue Property="Label" String="Delivery Block Reason"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="LineLevelDeliveryBlock"/>
+                            <PropertyValue Property="Label" String="Line Level Delivery Block"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SDProcessStatus"/>
+                            <PropertyValue Property="Label" String="SD Process Status"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="TransactionCurrency"/>
+                            <PropertyValue Property="Label" String="Transaction Currency"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="BOMHeaderPrice"/>
+                            <PropertyValue Property="Label" String="BOM Header Price"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="BOMComponentTotal"/>
+                            <PropertyValue Property="Label" String="BOM Component Total"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ShippingType"/>
+                            <PropertyValue Property="Label" String="Shipping Type"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="IncotermsPart1"/>
+                            <PropertyValue Property="Label" String="Incoterms Part1"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SortZTAP"/>
+                            <PropertyValue Property="Label" String="Sort ZTAP"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="FiscalYearVariant"/>
+                            <PropertyValue Property="Label" String="Fiscal Year Variant"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SalesGroup"/>
+                            <PropertyValue Property="Label" String="Sales Group"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="CustomerGroup"/>
+                            <PropertyValue Property="Label" String="Customer Group"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DelivBlockReasonForSchedLine"/>
+                            <PropertyValue Property="Label" String="Delivery Block Reason For Schedule Line"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="LineItemRejectionCode"/>
+                            <PropertyValue Property="Label" String="Line Item Rejection Code"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="GoodsReceiptDate"/>
+                            <PropertyValue Property="Label" String="Goods Receipt Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="PurchaseOrder"/>
+                            <PropertyValue Property="Label" String="Purchase Order"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="PurchaseOrderItem"/>
+                            <PropertyValue Property="Label" String="Purchase Order Item"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryStatus"/>
+                            <PropertyValue Property="Label" String="DeliveryStatus"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryStatusDescription"/>
+                            <PropertyValue Property="Label" String="Delivery Status Description"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="GoodsReceiptQuantity"/>
+                            <PropertyValue Property="Label" String="Goods Receipt Quantity"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="TotalCreditCheckStatus"/>
+                            <PropertyValue Property="Label" String="Total Credit Check Status"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="TotalDeliveryStatus"/>
+                            <PropertyValue Property="Label" String="Total Delivery Status"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="OrderRelatedBillingStatus"/>
+                            <PropertyValue Property="Label" String="Order Related Billing Status"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="StatusCriticality"/>
+                            <PropertyValue Property="Label" String="Status Criticality"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="StatusCriticalityDescription"/>
+                            <PropertyValue Property="Label" String="Status Criticality Description"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ShipNotBilledStatus"/>
+                            <PropertyValue Property="Label" String="Ship Not Billed Status"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ShipNotBilledCriticality"/>
+                            <PropertyValue Property="Label" String="Ship Not Billed Criticality"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="CustomerExpectedPrice"/>
+                            <PropertyValue Property="Label" String="Customer Expected Price"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="po_type"/>
+                            <PropertyValue Property="Label" String="PO Type"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="UnconfirmedQty"/>
+                            <PropertyValue Property="Label" String="Unconfirmed Quantity"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DeliveryQty"/>
+                            <PropertyValue Property="Label" String="Delivery Quantity"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="ShippedQty"/>
+                            <PropertyValue Property="Label" String="Shipped Quantity"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="NetOrderValue"/>
+                            <PropertyValue Property="Label" String="Net Order Value"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="BillingBlock"/>
+                            <PropertyValue Property="Label" String="Billing Block"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SalesOffice"/>
+                            <PropertyValue Property="Label" String="Sales Office"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="DocumentDate"/>
+                            <PropertyValue Property="Label" String="Document Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="StorageLocation"/>
+                            <PropertyValue Property="Label" String="Storage Location"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="EtaCustomerDate"/>
+                            <PropertyValue Property="Label" String="ETA Customer Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="EtdDate"/>
+                            <PropertyValue Property="Label" String="ETD Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="GoodsIssueDate"/>
+                            <PropertyValue Property="Label" String="Goods Issue Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="BilledDate"/>
+                            <PropertyValue Property="Label" String="Billed Date"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="currency"/>
+                            <PropertyValue Property="Label" String="Currency"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="prd_hir"/>
+                            <PropertyValue Property="Label" String="Product Hierarchy (prd_hir)"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="open_status"/>
+                            <PropertyValue Property="Label" String="Order Status Code"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="SoldToPartyDescription"/>
+                            <PropertyValue Property="Label" String="Sold To Party Description"/>
+                            <Annotation Term="HTML5.CssDefaults">
+                                <Record Type="HTML5.CssDefaultsType">
+                                    <PropertyValue Property="width" String="12rem"/>
+                                </Record>
+                            </Annotation>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Baseunit"/>
+                            <PropertyValue Property="Label" String="Base Unit"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <!-- Filter field names (column headers come from the UI.LineItem labels) -->
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/CreationDate">
+                <Annotation Term="Common.Label" String="Creation Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrder">
+                <Annotation Term="Common.Label" String="Sales Order"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrganization">
+                <Annotation Term="Common.Label" String="Sales Organization"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/created_by">
+                <Annotation Term="Common.Label" String="Created By"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/open_status_desc">
+                <Annotation Term="Common.Label" String="Order Status"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Order_reason">
+                <Annotation Term="Common.Label" String="Order Reason"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrderType">
+                <Annotation Term="Common.Label" String="Sales Order Type"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DistributionChannel">
+                <Annotation Term="Common.Label" String="Distribution Channel"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SoldTo">
+                <Annotation Term="Common.Label" String="Sold To Party"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Material">
+                <Annotation Term="Common.Label" String="Material"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/MaterialGroup">
+                <Annotation Term="Common.Label" String="Material Group"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Plant">
+                <Annotation Term="Common.Label" String="Plant"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/CustomerPO">
+                <Annotation Term="Common.Label" String="Customer Reference"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/LineItemRejectionCode">
+                <Annotation Term="Common.Label" String="Reason For Rejection"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DelivBlockReasonForSchedLine">
+                <Annotation Term="Common.Label" String="Schedule Line Block"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Customer">
+                <Annotation Term="Common.Label" String="Customer"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOffice">
+                <Annotation Term="Common.Label" String="Sales Office"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/DocumentDate">
+                <Annotation Term="Common.Label" String="Document Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/ProductHierarchy">
+                <Annotation Term="Common.Label" String="Product Hierarchy"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/StorageLocation">
+                <Annotation Term="Common.Label" String="Storage Location"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/SalesOrderItemCategory">
+                <Annotation Term="Common.Label" String="Sales Order Item Category"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/EtaCustomerDate">
+                <Annotation Term="Common.Label" String="ETA Customer Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/EtdDate">
+                <Annotation Term="Common.Label" String="ETD Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/Material_Availability_Date">
+                <Annotation Term="Common.Label" String="Material Availability Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/GoodsIssueDate">
+                <Annotation Term="Common.Label" String="Goods Issue Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_OPERATIONAL_REPORTType/BilledDate">
+                <Annotation Term="Common.Label" String="Billed Date"/>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

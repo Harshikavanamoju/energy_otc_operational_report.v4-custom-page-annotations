@@ -1,0 +1,80 @@
+/* Enter your custom styles here */
+.subtotalRow {
+    background-color: #fff9c4;
+    font-weight: bold;
+}
+
+/* Group the arrow buttons on the right */
+.columnPersoArrowGroup {
+  display: inline-flex;
+  gap: 0.25rem;             /* space between up/down buttons */
+}
+
+/* Make arrow buttons compact & visually subtle */
+.columnPersoArrowGroup .sapMBtn {
+  min-width: 2rem;
+}
+
+.columnPersoArrowGroup .sapMBtnInner {
+  padding: 0.25rem 0.5rem;
+}
+
+/* List spacing & separators nicer */
+.columnPersoList .sapMLIB {
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.columnPersoList .sapMLIB:last-child {
+  border-bottom: none;
+}
+
+/* Toolbar at top */
+.columnPersoToolbar {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Hide/Show all buttons style */
+.columnPersoToolbar .sapMBtn {
+  margin-left: 0.25rem;
+}
+
+/* Make dialog wide enough and content breathe */
+.columnPersoDialog .sapMDialogScrollCont {
+  padding: 0 !important; /* we handle padding via content class */
+}
+
+
+/* Ensure the arrow group column content stays right-aligned and neat */
+.columnPersoArrowGroup {
+  gap: 0.25rem;
+}
+
+.columnPersoCell {
+  display: flex;
+  align-items: center;
+}
+
+
+
+/* Page content fills the viewport and uses normal block flow */
+.fullPage .sapMPageContent {
+  height: 100vh;
+}
+
+/* Table stretches to its container height */
+#otcTable {
+  height: 100%;
+}
+
+.centerNoDataText {
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical center */
+    height: 100%;              /* take full noData container height */
+    font-size: 1rem;
+    color: #666;
+    text-align: center;
+}
+
+
+/* Enter your custom styles here */
